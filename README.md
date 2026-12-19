@@ -20,7 +20,11 @@
 <br>
 <h3>Certifications</h3>
 
-- currently doing CRTO & Sektor7 Malware Dev, Maldevacademy & CRTL, CETP & CARTP (Altered Security)
+- currently doing CRTO & CRTL, Sektor7 Malware Dev, Maldevacademy, CETP (Altered Security), 13Cubed IWM & IWE (Forensics)
+
+- [CARTP Certified Azure Red Team Professional](https://www.credential.net/76b3db5f-6586-4047-87f3-3e567d4ba6a3#acc.hK2ywA8L)
+
+  <img align="center" width="110px" height="110px"  src="https://avantguard.io/hs-fs/hubfs/CARTP.png?width=400&name=CARTP.png"/>  
 
 - [CRTP Certified Red Team Professional](https://www.credential.net/148995e4-68f3-46c9-8adf-708125680802)
 
