@@ -109,7 +109,7 @@
 
 <h2> 🎯 Future plans:</h2>
 
-- CRTO
+- CRTL
 - Malware Development
 - Red Teaming
 
