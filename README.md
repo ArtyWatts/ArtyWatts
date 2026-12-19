@@ -1,19 +1,11 @@
 <h1>Hello, I'm Janek! <br/> Cybersecurity Enthusiast/Ethical Hacker</a>
 
-<h2>👨🏼‍💻 Cybersecurity Projects:</h2>
-
-(click on them to get more info)
-
- - <b>[CTF Example (Capture the flag)](https://github.com/ArtyWatts/CTFs/tree/main)</b>
- - <b>[Nessus Vulnerability Scanning](https://github.com/ArtyWatts/Nessus-Vulnerability-Scanning)</b> 
- - <b>[Security Audit Example](https://github.com/ArtyWatts/Security-Audit-Example)</b>
- - <b>[🐍 Python Practice](https://github.com/ArtyWatts/Python-Practice)</b>
- - <b>[Active Directoy Home Lab & powershell script to add users](https://github.com/ArtyWatts/ActiveDirectory-Powershell/tree/main)</b>
- - <b>[Simple Password Generator in Python](https://github.com/ArtyWatts/SimplePasswordGenerator/tree/main)</b>
- - <b>[Password Manager in Python]()</b> (soon)
- - <b>[File Integrity Monitor]()</b> (soon) 
- - <b>[84 completed rooms on TryHackMe.com](https://tryhackme.com/p/yyyyy)</b> <img align="center" width="160px" src="https://tryhackme-badges.s3.amazonaws.com/yyyyy.png" alt="TryHackMe">
- - <b>[Very active on Hackthebox]()</b>
+<h2>👨🏼‍💻 Focus Areas</h2>
+ 
+- **Internal & External Pentesting** – Active Directory, Azure/Entra ID, web applications, physical assessments
+- **Red Teaming** – C2 frameworks, phishing campaigns, OSINT
+- **Malware Development** – currently deepening through Sektor7 and MalDev Academy
+- **Digital Forensics & Incident Response** – currently deepening through 13Cubed (Windows Memory & Endpoint Forensics)
  
  
   
@@ -78,31 +70,39 @@
 
 
 <br>
-<h2>Applications, languages & tools I have had exposure to:</h2>
-
--  C, 🐍 Python, SQL, HTML, CSS, Java
--  Kali Linux
--  Internal Pentest, Active Directory, Azure/EntraID
--  External Pentest, C2 Frameworks
--  Physical Pentest
--  Webapplication Pentest
--  Phishing Campaigns
--  OSINT (Open-Source Intelligence)
--  VMs, Oracle Virtual Box
--  SIEM tools, SPL, searches and visualiziation with Splunk, (Chronicle)
--  IDS/IPS tools
--  Packetsniffers (tcpdump, Wireshark)
--  Cryptography
--  Vulnerability Management (Nessus,SCAP Compliance Checker)
--  Security Frameworks, Controls & Compliance (NIST CSF, CIA Triad, Incident Response Playbooks, Security Audits, PCI-DSS, GDPR, ISO/IEC 27000)
--  Redundancy- and Emergencyplanning
--  Security Hardening
--  Bugbounties
--  TOR
--  Google Docs, Sheets for visual representation of data
--  IT-Support Experience
--  unrelated to cybersecurity: Photoshop, Adobe Premier, Cubase, Unreal Engine, Blender, Substance painter, Zbrush
-  
+<h2>🧰 Skills & Tools</h2>
+ 
+**Active Directory & Internal Pentesting**
+- Coercion & NTLM relay: `mitm6`, Responder, `ntlmrelayx` (LDAP/HTTP/SMB), PetitPotam / PrinterBug
+- ADCS attacks with Certipy (ESC1, ESC8), Shadow Credentials, PKINIT (`gettgtpkinit`)
+- Kerberoasting / AS-REP Roasting, RBCD, S4U delegation, DCSync, cross-domain trust abuse
+- Impacket, NetExec/CrackMapExec, BloodHound/SharpHound, Rubeus, Mimikatz, evil-winrm
+ 
+**Azure / Entra ID**
+- Cloud enumeration & privilege escalation, service principal & app registration abuse
+- ROADtools, AzureHound, MicroBurst; scoping of least-privilege test access (CARTP)
+ 
+**Red Teaming & Malware Development**
+- C2: Cobalt Strike (Beacon, Malleable C2, BOFs), Sliver, Havoc
+- Windows loaders in C: indirect syscalls, ntdll unhooking (Hell's Gate / Perun's Fart), AMSI/ETW patching, sleep obfuscation, process injection (APC, thread hijacking, module stomping)
+- LSASS dumping under PPL, incl. BYOVD / kernel-level techniques
+ 
+**Digital Forensics & Incident Response**
+- Disk & triage imaging: `dcfldd`, KAPE, qemu-nbd/VHDX, write-blocking
+- Timeline analysis: Plaso (`log2timeline`), Timesketch, EVTX / Registry / Prefetch / USB artifacts
+- Malware triage & large-scale data cleaning pipelines (ClamAV, YARA, magic-byte classification)
+- M365 / Entra incident response (BEC, Unified Audit Log, sign-in logs), server & iDRAC log forensics
+ 
+**Detection Engineering**
+- SIEM: Splunk (SPL), Wazuh rule writing, Chronicle
+- Sysmon, DNS-tunneling / Beacon C2 detection, packet analysis (Wireshark, tcpdump)
+ 
+**Programming**
+- C, Python, PowerShell, SQL
+ 
+**Reporting & Standards**
+- German & English pentest reporting, risk rating & remediation
+- NIST CSF, ISO/IEC 27000, PCI-DSS, GDPR
 
 <br> 
 <br>
