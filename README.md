@@ -1,6 +1,6 @@
 <h1>Janek Pukall</h1>
  
-**Penetration Tester & Red Teamer ** @ [syret GmbH](https://syret.de/) · Magdeburg, Germany
+Penetration Tester & Red Teamer @ [syret GmbH](https://syret.de/) · Magdeburg, Germany
  
 Offensive security with a focus on Active Directory & Azure/Entra ID, red team operations, malware development and digital forensics.
  
