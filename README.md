@@ -70,39 +70,36 @@
 
 
 <br>
-<h2>🧰 Skills & Tools</h2>
+<h2>🧰 Skills</h2>
  
 **Active Directory & Internal Pentesting**
-- Coercion & NTLM relay: `mitm6`, Responder, `ntlmrelayx` (LDAP/HTTP/SMB), PetitPotam / PrinterBug
-- ADCS attacks with Certipy (ESC1, ESC8), Shadow Credentials, PKINIT (`gettgtpkinit`)
-- Kerberoasting / AS-REP Roasting, RBCD, S4U delegation, DCSync, cross-domain trust abuse
-- Impacket, NetExec/CrackMapExec, BloodHound/SharpHound, Rubeus, Mimikatz, evil-winrm
+- Taking an assessment from no credentials to Domain or Forest Domination
+- Identifying and exploiting misconfigurations, then translating them into concrete remediation advice
  
 **Azure / Entra ID**
-- Cloud enumeration & privilege escalation, service principal & app registration abuse
-- ROADtools, AzureHound, MicroBurst; scoping of least-privilege test access (CARTP)
+- Cloud and hybrid identity assessments
+- Scoping engagements around least-privilege test access and realistic assume-breach scenarios
  
 **Red Teaming & Malware Development**
-- C2: Cobalt Strike (Beacon, Malleable C2, BOFs), Sliver, Havoc
-- Windows loaders in C: indirect syscalls, ntdll unhooking (Hell's Gate / Perun's Fart), AMSI/ETW patching, sleep obfuscation, process injection (APC, thread hijacking, module stomping)
-- LSASS dumping under PPL, incl. BYOVD / kernel-level techniques
+- Operating C2 infrastructure with an OPSEC-first mindset against modern EDR
+- Developing Windows loaders and tooling in C: in-memory execution, syscall and unhooking techniques, AMSI/ETW evasion, process injection and sleep obfuscation
+- Understanding detection from both sides, building offensive tooling and the signatures that catch it
  
 **Digital Forensics & Incident Response**
-- Disk & triage imaging: `dcfldd`, KAPE, qemu-nbd/VHDX, write-blocking
-- Timeline analysis: Plaso (`log2timeline`), Timesketch, EVTX / Registry / Prefetch / USB artifacts
-- Malware triage & large-scale data cleaning pipelines (ClamAV, YARA, magic-byte classification)
-- M365 / Entra incident response (BEC, Unified Audit Log, sign-in logs), server & iDRAC log forensics
+- Forensically sound acquisition and triage of disks, memory and large evidence sets
+- Timeline reconstruction and artifact analysis to answer what happened, when and how
+- Malware triage and large-scale data-cleaning pipelines, cloud IR across M365 / Entra (BEC, audit and sign-in logs) and server/iDRAC log forensics
  
 **Detection Engineering**
-- SIEM: Splunk (SPL), Wazuh rule writing, Chronicle
-- Sysmon, DNS-tunneling / Beacon C2 detection, packet analysis (Wireshark, tcpdump)
+- Writing and tuning SIEM detections (Splunk, Wazuh) for C2, DNS tunneling and lateral movement
+- Bridging red and blue: turning offensive experience into practical detection logic
+ 
+**Reporting & Communication**
+- Clear, actionable pentest reporting in German and English, with risk rating and remediation
+- Comfortable working alongside NIST CSF, ISO/IEC 27000, PCI-DSS and GDPR requirements
  
 **Programming**
 - C, Python, PowerShell, SQL
- 
-**Reporting & Standards**
-- German & English pentest reporting, risk rating & remediation
-- NIST CSF, ISO/IEC 27000, PCI-DSS, GDPR
 
 <br> 
 <br>
@@ -120,30 +117,11 @@
 
 - Why Cybersecurity? <br>
 
- I am an individual with a high level of dedication and a strong interest in enhancing my skills in the areas that pique my interest. This certainly includes the cybersecurity space.
- My best skill is putting in the hours for any goal I want to accomplish, and I do it with complete trust in myself. Whatever the distance or difficulty, I will get there.
- I place high value on protecting the privacy of data and like to customize and optimize relevant procedures, preferably in a team environment. A second or third opinion is always helpful to ensure 
- that all security goals are met, and any possible angle is covered.
- I believe that the most advantageous aspect of the field of cybersecurity is that I will never run out of things to learn. Practicing new tasks, applications and techniques is always exciting to me. 
- Thankfully, there will always be innovation and thus, new things to learn.
+What draws me to security is that it never stands still, there's always a new technique, a new defense, and a new way around it to work out. I like going deep on hard problems and staying with them until they give, whether that's an attack path that won't open or a loader that keeps getting caught. I also value working in a team: a second or third perspective is often what makes sure every angle of an assessment is covered, and I care about handling the data I'm trusted with responsibly.
 
 <br>
-- Other hobbies:
 
-<br><p> 🏐 Volleyball<p/>
-  I have been playing volleyball for 15 years now and play in the Regionalliga, which is 1 League below the 3.Bundesliga. The sport starts to become professional at the 2. Bundesliga level in Germany.
-  I also go to the gym frequently to stay fit, healthy and enhance my volleyball skills.
-
-<br><p> 🎹 Music</p>
-  Music has also played a vital role in my life. I am able to play the piano (14 years of experience) and guitar (4 years of experience). I have been composing music for movies for several years.
-
-  
-
-  <br><p> 🎮 Gaming</p>
-
-  I am a passionate and long time gamer. From 2014 to 2018 I was a progamer in Starcraft 2 reaching rank 1 on the European server for some time, and even took part in boot camps which took place in Seoul, Southkorea. I lived there for a few months before returning back to Germany.
-  I've also reached the highest ranks in Counter Strike GO and League of Legends. Some people would probably consider this a waste of time, but I am actually very proud of what I achieved and all 
-  the experiences I made along the way. All this took a lot of effort, sweat and tears, but when I set out to do something, I commit to it with all my heart. While I game less and less nowadays, I still use it to unwind after a long day of working/learning. 
+Outside of work: volleyball in the Regionalliga (15 years), piano and guitar, composing film music, and digital painting. From 2014 to 2018 I played StarCraft II professionally, reaching rank 1 on the European server and training at bootcamps in Seoul.
 
   
   <br><p> 🧑🏼‍🎨Painting</p>
