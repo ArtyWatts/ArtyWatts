@@ -1,11 +1,8 @@
-<h1>Hello, I'm Janek! <br/> Cybersecurity Enthusiast/Ethical Hacker</a>
-
-<h2>👨🏼‍💻 Focus Areas</h2>
+<h1>Janek Pukall</h1>
  
-- **Internal & External Pentesting** – Active Directory, Azure/Entra ID, web applications, physical assessments
-- **Red Teaming** – C2 frameworks, phishing campaigns, OSINT
-- **Malware Development** – currently deepening through Sektor7 and MalDev Academy
-- **Digital Forensics & Incident Response** – currently deepening through 13Cubed (Windows Memory & Endpoint Forensics)
+**Penetration Tester & Red Team Operator** @ [syret GmbH](https://syret.de/) · Magdeburg, Germany
+ 
+Offensive security with a focus on Active Directory & Azure/Entra ID, red team operations, malware development and digital forensics.
  
  
   
